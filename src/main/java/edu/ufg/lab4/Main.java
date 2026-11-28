@@ -82,6 +82,7 @@ public class Main {
     private static void importar(Scanner teclado, GestionAlumnos gestion) {
         System.out.print("Ruta del archivo (Enter = " + ARCHIVO_POR_DEFECTO + "): ");
         String ruta = teclado.nextLine().trim();
+        // Si el usuario presiona Enter sin escribir ruta, usa el archivo predeterminado
         if (ruta.isEmpty()) {
             ruta = ARCHIVO_POR_DEFECTO;
         }
@@ -94,6 +95,7 @@ public class Main {
     }
 
     private static boolean hayDatos(GestionAlumnos gestion) {
+        // Comprueba si hay alumnos cargados antes de intentar mostrar u ordenar
         if (gestion.estaVacia()) {
             System.out.println("Primero debe importar los estudiantes (opción 1).");
             return false;
