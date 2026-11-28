@@ -19,16 +19,16 @@ public class Ordenamiento {
      */
     public static void seleccion(ArrayList<Alumno> lista, Comparator<Alumno> criterio) {
         int n = lista.size();
-
+// Recorre hasta n - 2 porque el último elemento queda ubicado por descarte
         for (int i = 0; i < n - 1; i++) {
             int indiceMenor = i;
-
+// Busca el índice del elemento mínimo en el subarreglo restante [i + 1, n - 1]
             for (int j = i + 1; j < n; j++) {
                 if (criterio.compare(lista.get(j), lista.get(indiceMenor)) < 0) {
                     indiceMenor = j;
                 }
             }
-
+// Intercambia solo si se encontró un elemento menor en una posición posterior
             if (indiceMenor != i) {
                 Alumno temporal = lista.get(i);
                 lista.set(i, lista.get(indiceMenor));
