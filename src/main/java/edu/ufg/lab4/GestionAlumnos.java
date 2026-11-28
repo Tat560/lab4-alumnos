@@ -9,6 +9,7 @@ import java.util.Comparator;
  */
 public class GestionAlumnos {
 
+    // Lista dinámica que almacena los alumnos cargados desde el archivo
     private ArrayList<Alumno> Alumnos = new ArrayList<>();
     private final ExcelReader lector = new ExcelReader();
 
@@ -21,7 +22,7 @@ public class GestionAlumnos {
         return Alumnos.isEmpty();
     }
 
-    //Mostramos los datos de los alumnos
+    //Mostramos los datos de 
     public void mostrar(String titulo) {
         System.out.println();
         System.out.println("=== " + titulo + " (" + Alumnos.size() + " registros) ===");
