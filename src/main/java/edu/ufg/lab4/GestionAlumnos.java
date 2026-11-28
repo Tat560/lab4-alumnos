@@ -21,6 +21,7 @@ public class GestionAlumnos {
         return Alumnos.isEmpty();
     }
 
+    //Mostramos los datos de los alumnos
     public void mostrar(String titulo) {
         System.out.println();
         System.out.println("=== " + titulo + " (" + Alumnos.size() + " registros) ===");
