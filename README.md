@@ -31,3 +31,5 @@ los guarda en un `ArrayList<Alumno>` y los ordena con **Selection Sort** manual 
 ## Notas
 - La fila de encabezados no se convierte en objeto; las filas vacías o inválidas se omiten con un aviso.
 - No se usa `Collections.sort` ni `List.sort`: el ordenamiento es Selection Sort propio.
+- Maryorie Lissbeth Villalta Flores implementó comparadores, implementó Selection Sort e implementó Main, menú, pruebas y documentación.
+- Tatiana AbigaiL Ascencio Suriano implemenntó configuración de repositorio y GitHub Projects, implementó clase alumno y ExcelReader con Apache POI
